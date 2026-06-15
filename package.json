@@ -1,0 +1,12 @@
+{
+  "name": "express-ecommerce-local",
+  "version": "1.0.0",
+  "description": "Simple Express-only backend for e-commerce using local JSON storage",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
